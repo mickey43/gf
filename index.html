@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="hi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>For You 💌</title>
+  <style>
+    :root{
+      --bg: linear-gradient(135deg,#f7f1ff 0%,#e0f7ff 100%);
+      --card:#ffffff;
+      --accent:#ff6b81;
+      --muted:#666;
+      --radius:18px;
+      --shadow: 0 10px 30px rgba(13,12,20,0.08);
+      font-family: "Segoe UI", Roboto, "Noto Sans", sans-serif;
+    }
+    html,body{height:100%;margin:0;background:var(--bg);color:#111;}
+    .wrap{
+      min-height:100vh;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      padding:32px;
+      gap:20px;
+    }
+    .card{
+      width:100%;
+      max-width:920px;
+      background:var(--card);
+      border-radius:var(--radius);
+      box-shadow:var(--shadow);
+      overflow:hidden;
+      display:grid;
+      grid-template-columns: 1fr 380px;
+      align-items:stretch;
+    }
+    @media(max-width:880px){
+      .card{grid-template-columns:1fr; padding-bottom:20px;}
+    }
+    .left{
+      padding:36px;
+    }
+    .hero-title{
+      font-size:28px;
+      margin:0 0 10px 0;
+      letter-spacing:0.2px;
+    }
+    .subtitle{color:var(--muted); margin-bottom:18px;}
+    .message{
+      line-height:1.6;
+      font-size:16px;
+      color:#222;
+    }
+    .small-cta{
+      margin-top:22px;
+      display:flex;
+      gap:12px;
+      align-items:center;
+      flex-wrap:wrap;
+    }
+    .btn{
+      display:inline-block;
+      padding:10px 16px;
+      border-radius:12px;
+      text-decoration:none;
+      font-weight:600;
+      box-shadow: 0 6px 18px rgba(16,24,40,0.06);
+    }
+    .btn-primary{
+      background:linear-gradient(90deg,var(--accent),#ff8aa2);
+      color:white;
+      border: none;
+    }
+    .btn-ghost{
+      background:transparent;
+      color:var(--accent);
+      border: 1px solid rgba(255,107,129,0.16);
+    }
+    .right{
+      background: radial-gradient(circle at 20% 10%, rgba(255, 107, 129,0.06), transparent 20%),
+                  linear-gradient(180deg,#fff 0%, #fff8fb 100%);
+      padding:28px;
+      display:flex;
+      flex-direction:column;
+      gap:18px;
+      justify-content:center;
+    }
+    .photo {
+      width:100%;
+      height:220px;
+      border-radius:12px;
+      background-image: url('https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?q=80&w=1400&auto=format&fit=crop&ixlib=rb-4.0.3&s='); /* change if you have a photo */
+      background-size:cover;
+      background-position:center;
+      box-shadow: 0 8px 30px rgba(16,24,40,0.06);
+    }
+    .small{
+      font-size:14px;color:var(--muted);
+    }
+    .stats{
+      display:flex;
+      gap:10px;flex-wrap:wrap;
+    }
+    .pill{
+      background:rgba(255,107,129,0.06);
+      border-radius:12px;
+      padding:8px 12px;
+      font-weight:600;
+      color:var(--accent);
+      font-size:14px;
+    }
+    footer{padding:12px 18px;text-align:center;color:var(--muted);font-size:13px;}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="card" role="main">
+      <div class="left">
+        <h1 class="hero-title">Tumhare Liye — Ek Chhota Sa Surprise 💖</h1>
+        <div class="subtitle">Choti si site jo main sirf tumhare liye banaya.</div>
+        <p class="message">
+          Jab bhi tum is page ko dekho, yaad rakhna — tum hi woh ho jinke liye main roz thoda sa behtar banne ki koshish karta hoon.
+          Yeh sirf shuruaat hai — agar chaho main isme tumhari favourite photo, song link, aur koi message add kar dunga.
+        </p>
+
+        <div class="small-cta">
+          <a class="btn btn-primary" href="#open-letter">Open Letter</a>
+          <a class="btn btn-ghost" href="https://wa.me/919826145750?text=Hey%20love!%20I%20saw%20your%20page%20🙂" target="_blank" rel="noopener">Send WhatsApp</a>
+        </div>
+
+        <section id="open-letter" style="margin-top:22px;">
+          <h3 style="margin:18px 0 8px 0;">Ek Chhoti Si Letter</h3>
+          <p class="message">
+            Tumhari muskaan mere din ka sabse sundar hissa hai. Chhoti chhoti baatein jo tum karti ho — unka main shukrguzar hoon.
+            Aaj se bhi zyada pyaar aur waqt dene ka wada — aur saath hi tumhari har silly joke par hansne ka license 🎟️.
+          </p>
+        </section>
+      </div>
+
+      <aside class="right" aria-label="Photo and details">
+        <div class="photo" role="img" aria-label="A pretty photo"></div>
+        <div>
+          <div class="small">Favorite things</div>
+          <div class="stats" style="margin-top:8px;">
+            <span class="pill">Coffee ☕</span>
+            <span class="pill">Movies 🎬</span>
+            <span class="pill">Walks 🌙</span>
+          </div>
+        </div>
+        <div style="margin-top:6px;">
+          <div class="small">Made with ❤️ by <strong>Mahesh</strong></div>
+        </div>
+      </aside>
+    </div>
+  </div>
+
+  <footer>Yeh page tumhare liye — kabhi bhi edit karna, customize karna — main help kar dunga.</footer>
+</body>
+</html>
